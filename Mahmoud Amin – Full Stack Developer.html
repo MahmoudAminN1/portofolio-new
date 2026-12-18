@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mahmoud Amin – Full Stack Developer</title>
+<meta name="claude:search" content="Personal portfolio of Mahmoud Amin, a full stack developer from Cairo who builds React and Node.js apps. It has an animated landing page with a typing headline, project cards with live demos, a work timeline, a dot map of his 148th place finish out of 4,119 in a machine learning competition, skills and full contact details. Dark aurora glow look. Also known as a developer portfolio or resume site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0a1d;--panel:#1a1536;--text:#efeaff;--muted:#a29dcb;--pink:#ff4fa3;--cyan:#42f0ff;--violet:#7c5cff;--line:rgba(160,150,255,.16);
+--display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--body:'DM Sans','Segoe UI',system-ui,sans-serif;
+--gut:clamp(1.25rem,6vw,5rem);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f7f4ff;--panel:#ffffff;--text:#1b1640;--muted:#5e5988;--pink:#d6147a;--cyan:#0a7f91;--violet:#5b3df0;--line:rgba(80,60,200,.16)}}
+:root[data-theme="light"]{--bg:#f7f4ff;--panel:#ffffff;--text:#1b1640;--muted:#5e5988;--pink:#d6147a;--cyan:#0a7f91;--violet:#5b3df0;--line:rgba(80,60,200,.16)}
+:root[data-theme="dark"]{--bg:#0c0a1d;--panel:#1a1536;--text:#efeaff;--muted:#a29dcb;--pink:#ff4fa3;--cyan:#42f0ff;--violet:#7c5cff;--line:rgba(160,150,255,.16)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.7 var(--body);overflow-x:hidden;position:relative}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.38;animation:drift 26s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:42vw;height:42vw;background:var(--violet);top:-10vw;left:-8vw}
+.aurora i:nth-child(2){width:36vw;height:36vw;background:var(--pink);top:30vh;right:-12vw;animation-delay:-9s}
+.aurora i:nth-child(3){width:30vw;height:30vw;background:var(--cyan);bottom:-12vw;left:25vw;animation-delay:-16s;opacity:.22}
+@keyframes drift{to{transform:translate(8vw,6vh) scale(1.15)}}
+.wrap{max-width:76rem;margin:0 auto;padding:0 var(--gut)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.5rem 0;font-weight:500}
+nav .links{display:flex;gap:1.5rem;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted);transition:color .2s}nav a:hover{color:var(--text)}
+nav .logo{font:800 1.25rem var(--display);color:var(--text)}
+.hero{min-height:calc(100svh - 5rem);display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding:2rem 0 4rem}
+.hi{color:var(--cyan);font-weight:500;margin:0 0 1rem}
+.hero h1{font:800 clamp(2.8rem,8vw,6rem)/1.05 var(--display);letter-spacing:-.025em;margin:0 0 1.25rem;padding-bottom:.12em}
+.grad{background:linear-gradient(100deg,var(--pink),var(--violet),var(--cyan),var(--pink));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 8s linear infinite}
+@keyframes flow{to{background-position:300% 0}}
+.role{font:600 clamp(1.2rem,3vw,1.7rem)/1.3 var(--display);min-height:1.4em;margin:0 0 1.25rem}
+.role .caret{display:inline-block;width:3px;height:1em;background:var(--pink);margin-left:3px;vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.sub{max-width:34rem;color:var(--muted);font-size:clamp(1rem,2.2vw,1.15rem);margin:0 0 2rem}
+.btns{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.fill{background:linear-gradient(100deg,var(--pink),var(--violet));color:#fff;box-shadow:0 8px 28px -8px var(--pink)}
+.btn.fill:hover{transform:translateY(-2px);box-shadow:0 14px 34px -8px var(--pink)}
+.btn.line{background:color-mix(in srgb,var(--panel) 70%,transparent);color:var(--text)}.btn.line:hover{transform:translateY(-2px);background:var(--panel)}
+.term{background:color-mix(in srgb,var(--panel) 72%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:18px;padding:1.25rem 1.5rem 1.5rem;box-shadow:0 30px 70px -30px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.07);animation:float 7s ease-in-out infinite;font:400 .95rem/1.8 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto}
+@keyframes float{50%{transform:translateY(-10px)}}
+.dots{display:flex;gap:.45rem;margin-bottom:1rem}.dots b{width:.7rem;height:.7rem;border-radius:50%;background:var(--pink)}.dots b:nth-child(2){background:var(--violet)}.dots b:nth-child(3){background:var(--cyan)}
+.term div{white-space:pre;opacity:0;animation:line .5s forwards}
+.term div:nth-child(2){animation-delay:.4s}.term div:nth-child(3){animation-delay:.8s}.term div:nth-child(4){animation-delay:1.2s}.term div:nth-child(5){animation-delay:1.6s}.term div:nth-child(6){animation-delay:2s}.term div:nth-child(7){animation-delay:2.4s}.term div:nth-child(8){animation-delay:2.8s}
+@keyframes line{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+.k{color:var(--violet)}.s{color:var(--cyan)}.p{color:var(--pink)}.c{color:var(--muted)}
+.strip{overflow:hidden;padding:1.25rem 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.strip div{display:flex;gap:3rem;width:max-content;animation:scroll 32s linear infinite;font:600 1.15rem var(--display);color:var(--muted)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:clamp(4rem,9vw,7rem) 0}
+h2{font:800 clamp(1.9rem,4.6vw,3rem)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 .75rem}
+.lead{color:var(--muted);max-width:38rem;margin:0 0 2.75rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.5rem}
+.card{background:color-mix(in srgb,var(--panel) 70%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-radius:20px;padding:1.75rem;display:flex;flex-direction:column;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 20px 50px -30px rgba(0,0,0,.5);transition:transform .25s ease-out,box-shadow .25s}
+.card:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 24px 60px -24px var(--pink)}
+.card h3{font:600 1.4rem var(--display);margin:0 0 .5rem}
+.card p{margin:0 0 1.25rem;color:var(--muted);flex:1}
+.tags{font-size:.9rem;color:var(--cyan);margin-bottom:1rem}
+.row{display:flex;gap:1.5rem;font-weight:700}
+.row a{color:var(--pink);text-decoration:none}.row a:hover{text-decoration:underline}
+.more{margin-top:2rem;color:var(--muted);max-width:50rem}.more b{color:var(--text);font-weight:500}
+.tl{list-style:none;margin:0;padding:0 0 0 2rem;border-left:2px solid transparent;border-image:linear-gradient(var(--pink),var(--violet),transparent) 1}
+.tl li{position:relative;padding-bottom:2.5rem}
+.tl li::before{content:"";position:absolute;left:calc(-2rem - 7px);top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 5px color-mix(in srgb,var(--pink) 25%,transparent)}
+.tl li.now::before{animation:pulse 2s ease-out infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px transparent}}
+.tl h3{font:600 1.3rem var(--display);margin:0}
+.when{color:var(--cyan);font-size:.95rem;margin:.15rem 0 .5rem}
+.tl p{margin:0;color:var(--muted);max-width:42rem}
+.field{background:color-mix(in srgb,var(--panel) 60%,transparent);border-radius:20px;padding:1.25rem;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+#dots{width:100%;height:280px;display:block}
+.cap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:.75rem;font-size:.95rem;color:var(--muted)}
+.cap b{color:var(--pink)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
+.skills h3{font:600 1.1rem var(--display);margin:0 0 .75rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chips span{background:color-mix(in srgb,var(--panel) 75%,transparent);border-radius:999px;padding:.25rem .9rem;font-size:.95rem;transition:background .2s,color .2s}
+.chips span:hover{background:var(--pink);color:#fff}
+.big{display:inline-block;font:800 clamp(1.1rem,4.6vw,2.4rem)/1.2 var(--display);text-decoration:none;overflow-wrap:anywhere;margin:.25rem 0 2.25rem}
+.big:hover{color:var(--pink)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.5rem 2rem;margin:0}
+.info dt{color:var(--muted);font-size:.9rem;margin:0 0 .15rem}
+.info dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.info a{text-decoration:none}.info a:hover{color:var(--pink);text-decoration:underline}
+footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:880px){.hero{grid-template-columns:1fr;min-height:0;padding-top:1rem}.term{animation:none}}
+@media (max-width:560px){nav .links{gap:.9rem;font-size:.9rem}.card{padding:1.4rem}}
+@media (hover:hover) and (pointer:fine){html.cur,html.cur *{cursor:none!important}}
+#cdot,#cring{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;opacity:0;transition:opacity .2s}
+.cshow #cdot,.cshow #cring{opacity:1}
+#cdot{width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:var(--pink);box-shadow:0 0 12px var(--pink)}
+#cring{width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;border:1.5px solid var(--cyan);transition:opacity .2s,width .25s,height .25s,margin .25s,background .25s,border-color .25s}
+#cring.hot{width:60px;height:60px;margin:-30px 0 0 -30px;background:color-mix(in srgb,var(--pink) 18%,transparent);border-color:var(--pink)}
+#cring.down{width:26px;height:26px;margin:-13px 0 0 -13px}
+.ctx{position:fixed;z-index:10000;min-width:14.5rem;padding:.45rem;border-radius:16px;background:color-mix(in srgb,var(--panel) 88%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 24px 60px -18px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.08);animation:pop .16s ease-out;transform-origin:top left}
+.ctx[hidden]{display:none}
+@keyframes pop{from{opacity:0;transform:scale(.94)}}
+.ctx .who{padding:.5rem .75rem .6rem;font:800 1rem var(--display);color:var(--text)}
+.ctx .who small{display:block;font:400 .8rem var(--body);color:var(--muted)}
+.ctx a,.ctx button{display:flex;align-items:center;gap:.7rem;width:100%;padding:.55rem .75rem;border:0;border-radius:10px;background:none;color:var(--text);font:500 .95rem var(--body);text-align:left;text-decoration:none;cursor:inherit}
+.ctx a:hover,.ctx button:hover,.ctx a:focus-visible,.ctx button:focus-visible{background:linear-gradient(100deg,var(--pink),var(--violet));color:#fff;outline:0}
+.ctx hr{border:0;height:1px;background:var(--line);margin:.35rem .5rem}
+.toast{position:fixed;left:50%;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));z-index:10001;transform:translate(-50%,20px);padding:.6rem 1.2rem;border-radius:999px;background:var(--panel);color:var(--text);font-weight:500;box-shadow:0 14px 40px -10px rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.term div{opacity:1}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="wrap">
+<nav><span class="logo">Mahmoud Amin</span>
+<div class="links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<div>
+<p class="hi">Hi, I’m</p>
+<h1><span class="grad">Mahmoud Amin</span></h1>
+<p class="role"><span id="role">Full stack developer</span><span class="caret" aria-hidden="true"></span></p>
+<p class="sub">I turn requirements into fast, clean React interfaces and the Node and database layers behind them. Based in Cairo, open to new roles.</p>
+<div class="btns"><a class="btn fill" href="#projects">See my work</a><a class="btn line" href="#contact">Get in touch</a></div>
+</div>
+<div class="term" aria-hidden="true">
+<div class="dots"><b></b><b></b><b></b></div>
+<div><span class="k">const</span> mahmoud = {</div>
+<div>  role: <span class="s">'Full stack developer'</span>,</div>
+<div>  city: <span class="s">'Cairo'</span>,</div>
+<div>  stack: [<span class="s">'React'</span>, <span class="s">'Node'</span>, <span class="s">'MongoDB'</span>],</div>
+<div>  mlRank: <span class="p">148</span>, <span class="c">// of 4,119</span></div>
+<div>  openToWork: <span class="p">true</span></div>
+<div>};</div>
+</div>
+</header>
+</div>
+
+<div class="strip" aria-hidden="true"><div><span>React</span><span>Node.js</span><span>MongoDB</span><span>JavaScript</span><span>Tailwind</span><span>SQL Server</span><span>Python</span><span>CatBoost</span><span>Git</span><span>REST APIs</span><span>React</span><span>Node.js</span><span>MongoDB</span><span>JavaScript</span><span>Tailwind</span><span>SQL Server</span><span>Python</span><span>CatBoost</span><span>Git</span><span>REST APIs</span></div></div>
+
+<div class="wrap">
+<section id="projects">
+<h2 class="rv">Things I’ve built</h2>
+<p class="lead rv">Small, finished apps you can open and use right now. Every one is live on GitHub Pages.</p>
+<div class="grid">
+<article class="card rv"><h3>Weather App</h3><p>Real-time weather with a UI that changes to match the conditions, plus location search.</p><div class="tags">JavaScript, API</div><div class="row"><a href="https://mahmoudaminn1.github.io/weatherApp/">Live demo</a><a href="https://github.com/MahmoudAminN1/weatherApp">Code</a></div></article>
+<article class="card rv" style="--d:.1s"><h3>Pomodoro Timer</h3><p>A focus timer that tracks your sessions, with smooth animations between work and break.</p><div class="tags">JavaScript</div><div class="row"><a href="https://mahmoudaminn1.github.io/pompdorotimer/">Live demo</a><a href="https://github.com/MahmoudAminN1/pompdorotimer">Code</a></div></article>
+<article class="card rv" style="--d:.2s"><h3>Todo List</h3><p>Task manager that saves to local storage, so your list is still there when you come back.</p><div class="tags">JavaScript, CSS</div><div class="row"><a href="https://mahmoudaminn1.github.io/todolist/">Live demo</a><a href="https://github.com/MahmoudAminN1/todolist">Code</a></div></article>
+<article class="card rv" style="--d:.3s"><h3>Interactive SPAs</h3><p>A set of single-page apps with dynamic forms, state management and reusable components.</p><div class="tags">React, SCSS</div><div class="row"><a href="https://mahmoudaminn1.github.io/project1/">Live demo</a><a href="https://github.com/MahmoudAminN1/project1">Code</a></div></article>
+</div>
+<p class="more rv"><b>Also in my toolbox:</b> DevConnect, a full-stack forum with authentication, live post updates and threaded comments (React, Node.js, SQL); a business workflow suite in C# and ASP.NET MVC on SQL Server; and low-level C++ algorithm work. More on <a href="https://github.com/MahmoudAminN1">GitHub</a>.</p>
+</section>
+
+<section id="experience">
+<h2 class="rv">Where I’ve worked</h2>
+<p class="lead rv">Internships and a first job, from full stack web to machine learning to AI data.</p>
+<ul class="tl">
+<li class="now rv"><h3>Data entry specialist, AI (automated vehicles), METI</h3><div class="when">October 2026 to now, Nasr City, Cairo</div><p>Preparing data that improves automated valet parking systems for self-driving vehicles. I work from daily team instructions and keep the data consistent and complete. My development background helps me understand the tools and the data workflow.</p></li>
+<li class="rv"><h3>Data science and machine learning, GCI World</h3><div class="when">April to July 2026, remote from Tokyo</div><p>Built a predictive model for sports analytics. I engineered more than 25 features, tuned CatBoost with Optuna under strict cross-validation and blended models with logistic regression.</p></li>
+<li class="rv"><h3>Full stack MERN, DEPI</h3><div class="when">December 2025 to July 2026, Cairo</div><p>Project-based internship building scalable apps with MongoDB, Express, React and Node. Covered REST API design, component architecture and agile workflows with professional mentors.</p></li>
+<li class="rv"><h3>BIS degree, Modern Academy</h3><div class="when">2022 to 2026, Maadi, Cairo</div><p>Bachelor of Business Information Systems, graduated with excellence. Systems analysis, databases and SQL, project management and OOP.</p></li>
+</ul>
+</section>
+
+<section id="ml">
+<h2 class="rv">148th out of 4,119</h2>
+<p class="lead rv">Each dot is one competitor in the global machine learning challenge, ordered by rank. The blue block is the top 3.6%, and the pink dot is me, with a private AUC of 0.853.</p>
+<div class="field rv"><canvas id="dots" role="img" aria-label="Grid of 4,119 dots, one per competitor, with the 148th highlighted"></canvas>
+<div class="cap"><span>Rank <b>1</b> starts top left</span><span>Python, CatBoost, LightGBM, Optuna</span></div></div>
+</section>
+
+<section id="skills">
+<h2 class="rv">What I work with</h2>
+<p class="lead rv">React is my home base, and I’m comfortable going down the stack.</p>
+<div class="skills">
+<div class="rv"><h3>Front end</h3><div class="chips"><span>React</span><span>JavaScript ES6+</span><span>HTML5</span><span>CSS3</span><span>Tailwind</span><span>Bootstrap</span><span>Responsive design</span></div></div>
+<div class="rv"><h3>Back end and data</h3><div class="chips"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>SQL Server</span><span>REST APIs</span><span>ERD design</span></div></div>
+<div class="rv"><h3>Machine learning</h3><div class="chips"><span>Python</span><span>scikit-learn</span><span>pandas</span><span>NumPy</span><span>CatBoost</span><span>LightGBM</span><span>Optuna</span></div></div>
+<div class="rv"><h3>Languages</h3><div class="chips"><span>JavaScript</span><span>Python</span><span>C++</span><span>C#</span><span>Arabic (native)</span><span>English (B2)</span></div></div>
+<div class="rv"><h3>Workflow</h3><div class="chips"><span>Git</span><span>Agile</span><span>VS Code</span><span>npm</span><span>Chrome DevTools</span><span>DFD</span></div></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="rv">Let’s build something</h2>
+<p class="lead rv">I’m open to front-end and full stack roles. The fastest way to reach me is email.</p>
+<a class="big rv" href="mailto:mahmoudamin9991@gmail.com">mahmoudamin9991@gmail.com</a>
+<dl class="info rv">
+<div><dt>Phone</dt><dd><a href="tel:+201023056567">+20 102 305 6567</a></dd></div>
+<div><dt>Location</dt><dd>Nasr City, Cairo, Egypt</dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/devreact/">linkedin.com/in/devreact</a></dd></div>
+<div><dt>GitHub</dt><dd><a href="https://github.com/MahmoudAminN1">github.com/MahmoudAminN1</a></dd></div>
+<div><dt>Earlier portfolio</dt><dd><a href="https://mahmoud-amin.w3spaces.com/index.html">mahmoud-amin.w3spaces.com</a></dd></div>
+</dl>
+</section>
+</div>
+<footer><div class="wrap">Designed and built by Mahmoud Amin, Cairo, 2026.</div></footer>
+<div id="cdot" aria-hidden="true"></div><div id="cring" aria-hidden="true"></div>
+<div class="ctx" id="ctx" role="menu" aria-label="Site menu" hidden>
+<div class="who">Mahmoud Amin<small>Full stack developer, Cairo</small></div>
+<button role="menuitem" data-go="top">Back to top</button>
+<button role="menuitem" data-go="projects">Projects</button>
+<button role="menuitem" data-go="experience">Experience</button>
+<button role="menuitem" data-go="contact">Contact</button>
+<hr>
+<button role="menuitem" data-copy="mahmoudamin9991@gmail.com">Copy email</button>
+<a role="menuitem" href="tel:+201023056567">Call me</a>
+<a role="menuitem" href="https://github.com/MahmoudAminN1" target="_blank" rel="noopener">Open GitHub</a>
+<a role="menuitem" href="https://www.linkedin.com/in/devreact/" target="_blank" rel="noopener">Open LinkedIn</a>
+<hr>
+<button role="menuitem" data-theme-toggle>Switch light or dark</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+var d=document.documentElement,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var dot=document.getElementById('cdot'),ring=document.getElementById('cring'),menu=document.getElementById('ctx'),toast=document.getElementById('toast');
+d.classList.add('cur');
+var mx=0,my=0,rx=0,ry=0,shown=false;
+function loop(){rx+=(mx-rx)*(still?1:.2);ry+=(my-ry)*(still?1:.2);ring.style.transform='translate3d('+rx+'px,'+ry+'px,0)';requestAnimationFrame(loop);}
+loop();
+document.addEventListener('pointermove',function(e){
+mx=e.clientX;my=e.clientY;dot.style.transform='translate3d('+mx+'px,'+my+'px,0)';
+if(!shown){shown=true;rx=mx;ry=my;d.classList.add('cshow');}
+ring.classList.toggle('hot',!!(e.target.closest&&e.target.closest('a,button,.card,.chips span,.btn')));});
+document.addEventListener('pointerdown',function(){ring.classList.add('down');});
+document.addEventListener('pointerup',function(){ring.classList.remove('down');});
+document.documentElement.addEventListener('mouseleave',function(){d.classList.remove('cshow');shown=false;});
+function say(t){toast.textContent=t;toast.classList.add('on');clearTimeout(say.t);say.t=setTimeout(function(){toast.classList.remove('on');},1800);}
+function close(){menu.hidden=true;}
+function items(){return Array.prototype.slice.call(menu.querySelectorAll('[role=menuitem]'));}
+document.addEventListener('contextmenu',function(e){
+e.preventDefault();menu.hidden=false;
+var w=menu.offsetWidth,h=menu.offsetHeight,x=Math.min(e.clientX,innerWidth-w-8),y=Math.min(e.clientY,innerHeight-h-8);
+menu.style.left=Math.max(8,x)+'px';menu.style.top=Math.max(8,y)+'px';
+menu.style.transformOrigin=(e.clientX>x?'top right':'top left');});
+document.addEventListener('pointerdown',function(e){if(!menu.hidden&&!menu.contains(e.target))close();});
+addEventListener('scroll',close,{passive:true});addEventListener('blur',close);addEventListener('resize',close);
+document.addEventListener('keydown',function(e){
+if(menu.hidden)return;
+if(e.key==='Escape'){close();return;}
+if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();var l=items(),i=l.indexOf(document.activeElement);i=e.key==='ArrowDown'?(i+1)%l.length:(i<=0?l.length-1:i-1);l[i].focus();}});
+function copy(t){
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){say('Email copied');},fb);}else fb();
+function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy');}catch(_){}document.body.removeChild(a);say(ok?'Email copied':'Copy failed: '+t);}}
+menu.addEventListener('click',function(e){
+var b=e.target.closest('[role=menuitem]');if(!b)return;
+if(b.dataset.go){var g=b.dataset.go;if(g==='top')scrollTo({top:0,behavior:'smooth'});else{var el=document.getElementById(g);if(el)el.scrollIntoView({behavior:'smooth'});}}
+else if(b.dataset.copy)copy(b.dataset.copy);
+else if('themeToggle' in b.dataset){var cur=d.dataset.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');d.dataset.theme=cur==='light'?'dark':'light';dispatchEvent(new Event('resize'));}
+close();});
+})();
+</script>
+
+<script>
+(function(){
+var d=document.documentElement,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+d.classList.add('js');
+var els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window&&!still){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12});els.forEach(function(el){io.observe(el);});}
+else els.forEach(function(el){el.classList.add('in');});
+var roles=['Full stack developer','React builder','Machine learning tinkerer'],ri=0,ci=roles[0].length,del=false,rt=document.getElementById('role');
+if(!still)(function tick(){var w=roles[ri];ci+=del?-1:1;rt.textContent=w.slice(0,ci);var t=del?40:85;
+if(!del&&ci===w.length){del=true;t=1800;}else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;t=350;}setTimeout(tick,t);})();
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!still)document.querySelectorAll('.card').forEach(function(c){
+c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(700px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg) translateY(-4px)';});
+c.addEventListener('pointerleave',function(){c.style.transform='';});});
+var c=document.getElementById('dots'),x=c.getContext('2d'),N=4119,ME=148,TOP=148,vis=true;
+function col(n){return getComputedStyle(d).getPropertyValue(n).trim();}
+function draw(t){
+var dpr=devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight;
+if(c.width!==Math.round(w*dpr)){c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);}
+x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,w,h);
+var cols=Math.ceil(Math.sqrt(N*w/h)),rows=Math.ceil(N/cols),s=Math.min(w/cols,h/rows),r=Math.max(s*.34,.8);
+var ox=(w-cols*s)/2,oy=(h-rows*s)/2,dim=col('--line'),cy=col('--cyan'),pk=col('--pink');
+x.fillStyle=dim;x.beginPath();
+for(var i=TOP;i<N;i++){var px=ox+(i%cols+.5)*s,py=oy+(Math.floor(i/cols)+.5)*s;x.moveTo(px+r,py);x.arc(px,py,r,0,6.2832);}
+x.fill();
+x.fillStyle=cy;x.beginPath();
+for(i=0;i<TOP;i++){px=ox+(i%cols+.5)*s;py=oy+(Math.floor(i/cols)+.5)*s;x.moveTo(px+r,py);x.arc(px,py,r,0,6.2832);}
+x.fill();
+var j=ME-1,mx=ox+(j%cols+.5)*s,my=oy+(Math.floor(j/cols)+.5)*s,p=still?0:(Math.sin((t||0)/450)+1)/2;
+x.strokeStyle=pk;x.globalAlpha=.6-p*.45;x.lineWidth=2;x.beginPath();x.arc(mx,my,r*3+p*r*3,0,6.2832);x.stroke();
+x.globalAlpha=1;x.fillStyle=pk;x.beginPath();x.arc(mx,my,r*2,0,6.2832);x.fill();
+if(!still&&vis)requestAnimationFrame(draw);}
+if('IntersectionObserver' in window&&!still)new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v&&!vis){vis=true;requestAnimationFrame(draw);}vis=v;}).observe(c);
+requestAnimationFrame(draw);
+addEventListener('resize',function(){if(still)draw(0);});
+})();
+</script>
+</body>
+</html>
